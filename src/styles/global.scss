@@ -1,0 +1,32 @@
+$primary-color: #0070f3;
+$default-color: #D4D4D8;
+
+@mixin button-style {
+  background: $primary-color;
+  color: white;
+}
+
+.custom-button {
+  @include button-style;
+  padding: 10px;
+}
+
+.btn-primary {
+  background-color: $primary-color;
+  transition: background-color 0.3s ease;
+  color: white;
+  
+  &:hover {
+    background-color: darken($primary-color, 10%);
+  }
+}
+
+.btn-default {
+  background-color: $default-color;
+  transition: background-color 0.3s ease;
+  color: black;
+
+  &:hover {
+    background-color: darken($default-color, 10%);
+  }
+}
